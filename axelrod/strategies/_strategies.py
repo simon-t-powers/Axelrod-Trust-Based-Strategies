@@ -23,6 +23,7 @@ annotated as to avoid some static testing. For example:
 
 import warnings
 
+from .costly_titfortat import CostlyTitForTat
 from .adaptive import Adaptive
 from .adaptor import AdaptorBrief, AdaptorLong
 from .alternator import Alternator
@@ -510,4 +511,5 @@ all_strategies = [
     ZDMischief,
     ZDSet2,
     e,
+    CostlyTitForTat
 ]
